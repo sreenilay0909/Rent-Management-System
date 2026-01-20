@@ -1,0 +1,8 @@
+
+{
+  "name": "SmartRent - Advanced Rental Manager",
+  "description": "A comprehensive rental management system for tracking houses, rooms, tenants, and monthly payments with AI-powered insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
